@@ -1,0 +1,5 @@
+print("Digite o preço do produto:")
+preço = float(input().strip("R$"))
+desconto = (preço * (10/100))
+desconto_p = (preço - desconto)
+print(f"O valor do produto com 10 % de desconto é de R$ {desconto_p:.2f}")

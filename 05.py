@@ -1,0 +1,6 @@
+print("Insira seu tempo de serviço na empresa:")
+Tempo_serv = float(input())
+print("Qual o valor do seu bônus por ano trabalhado?")
+bônus = float(input())
+bonificação = (bônus * Tempo_serv)
+print(f"Sua bonificação será de R$ {bonificação}")
